@@ -1,13 +1,13 @@
 {% set name = "archspec" %}
-{% set version = "0.2.6" %}
+{% set version = "0.2.9" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/archspec-{{ version }}.tar.gz
-  sha256: 2ea980955530499865225eff917b649b39fd014b53f8c6461b6348c1d8b866f1
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/archspec-{{ version }}.tar.gz
+  sha256: 7c04c60bcc9b1958124e23c82d118b262ab27ca3d1f07ff8cacb39b0c59e8058
 
 build:
   number: 0
