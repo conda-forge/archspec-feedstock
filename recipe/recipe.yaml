@@ -42,6 +42,19 @@ tests:
         - python ${{ python_min }}.*
     script:
       - archspec --help
+  - requirements:
+      run:
+        - pytest
+        - jsonschema
+    files:
+      source:
+        - tests/
+        # microarchitecture fixtures read by tests/test_cpu.py
+        - archspec/json/tests/
+        # read by tests/test_archspec.py::test_version
+        - pyproject.toml
+    script:
+      - python -m pytest -vv tests
 
 about:
   homepage: https://pypi.org/project/archspec/
